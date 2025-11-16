@@ -1,9 +1,11 @@
-<!DOCTYPE html><html lang="en" dir="ltr"><head>
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Safety Awareness</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
   <style>
-    @import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css');
     body {
       font-family: 'Arial', sans-serif;
       background: linear-gradient(#eef3ff, #d9e4ff);
@@ -42,10 +44,13 @@
       padding: 30px;
       border-radius: 18px;
       box-shadow: 0 6px 15px rgba(0,0,0,0.12);
-      background-image: url('https://i.imgur.com/0Z6Kjfv.png');
-      background-size: 140px;
+      transition: transform 0.3s, box-shadow 0.3s;
       background-repeat: no-repeat;
       background-position: bottom left;
+    }
+    .container:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
     }
     h2 {
       margin-top: 0;
@@ -54,12 +59,15 @@
       align-items: center;
       gap: 10px;
     }
+    h2 i, h2 img.icon-img {
+      margin-right: 8px;
+    }
     .icon-img {
       width: 35px;
       height: auto;
     }
     ul li {
-      margin-bottom: 6px;
+      margin-bottom: 8px;
     }
     footer {
       background: linear-gradient(120deg, #3b82f6, #1e40af);
@@ -69,6 +77,8 @@
       margin-top: 40px;
       box-shadow: 0 -3px 8px rgba(0,0,0,0.15);
     }
+
+    /* Responsive */
     @media (max-width: 600px) {
       header h1 {
         font-size: 22px;
@@ -100,16 +110,22 @@
   <header>
     <h1>Home, Road, and Workplace Safety Awareness</h1>
     <p>Helping reduce risks and protect lives with clear safety guidance</p>
-  </header>  <nav>
+  </header>
+
+  <nav>
     <a href="#home">Home</a>
     <a href="#home-accidents">Home Accidents</a>
     <a href="#street-accidents">Road Accidents</a>
     <a href="#work-accidents">Workplace Accidents</a>
     <a href="#tips">General Tips</a>
-  </nav>  <div class="container" id="home">
-    <h2>Why Safety Awareness Matters</h2>
+  </nav>
+
+  <div class="container" id="home">
+    <h2><i class="fa-solid fa-circle-info"></i> Why Safety Awareness Matters</h2>
     <p>Learning about common hazards helps prevent injuries and saves lives. Understanding safety rules can make our homes, streets, and workplaces much safer.</p>
-  </div>  <div class="container" id="home-accidents">
+  </div>
+
+  <div class="container" id="home-accidents">
     <h2><i class="fa-solid fa-house-chimney-crack"></i> Home Accidents</h2>
     <p>Common home accidents include falls, burns, poisoning, and cuts. Many of these occur due to clutter, unsafe appliances, or lack of attention.</p>
     <ul>
@@ -118,10 +134,11 @@
       <li>Use non-slip mats in bathrooms and kitchens.</li>
       <li>Keep floors dry to prevent slipping.</li>
     </ul>
-  </div>  <div class="container" id="street-accidents">
+  </div>
+
+  <div class="container" id="street-accidents">
     <h2>
       <i class="fa-solid fa-car-burst"></i>
-      <img src="car-crash.png" class="icon-img" alt="Crash Icon" />
       Road Accidents
     </h2>
     <p>Road accidents can occur due to speeding, distraction, and not following traffic rules.</p>
@@ -131,7 +148,9 @@
       <li>Follow traffic signs and speed limits.</li>
       <li>Make sure your vehicle is well maintained.</li>
     </ul>
-  </div>  <div class="container" id="work-accidents">
+  </div>
+
+  <div class="container" id="work-accidents">
     <h2><i class="fa-solid fa-helmet-safety"></i> Workplace Accidents</h2>
     <p>Accidents at work may happen due to lack of training, faulty equipment, or ignoring safety measures.</p>
     <ul>
@@ -140,7 +159,9 @@
       <li>Use tools and machines only as instructed.</li>
       <li>Attend safety training sessions regularly.</li>
     </ul>
-  </div>  <div class="container" id="tips">
+  </div>
+
+  <div class="container" id="tips">
     <h2><i class="fa-solid fa-lightbulb"></i> General Safety Tips</h2>
     <ul>
       <li>Stay alert and aware of your surroundings.</li>
@@ -149,7 +170,9 @@
       <li>Install smoke detectors and check them monthly.</li>
       <li>Have a first-aid kit ready in your home, car, and workplace.</li>
     </ul>
-  </div>  <footer>
+  </div>
+
+  <footer>
     <p>© 2025 Safety Awareness Platform</p>
   </footer>
 </body>
